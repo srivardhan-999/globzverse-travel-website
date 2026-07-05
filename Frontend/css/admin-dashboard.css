@@ -1,0 +1,158 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    background: transparent;  /* no background */
+    color: #111;
+    padding: 2rem 1.5rem;
+    line-height: 1.5;
+}
+/* main container – no colors, only spacing */
+.dashboard {
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+h1, h2, h3, h4 {
+    font-weight: 500;
+    margin: 1.2rem 0 0.6rem 0;
+    letter-spacing: 0.01em;
+}
+h1 {
+    font-size: 2rem;
+    border-bottom: 1px solid #aaa;
+    padding-bottom: 0.3rem;
+    margin-top: 0;
+}
+h2 {
+    font-size: 1.6rem;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 0.2rem;
+}
+h3 {
+    font-size: 1.3rem;
+    margin-top: 1.5rem;
+}
+h4 {
+    font-size: 1.1rem;
+    margin: 1rem 0 0.3rem 0;
+}
+
+/* sections – no background, no border-radius, just borders */
+.section {
+    border: 1px solid #888;
+    padding: 1.5rem 1.5rem 1.8rem;
+    margin: 1.8rem 0;
+}
+.sub-section {
+    border: 1px solid #aaa;
+    padding: 1.2rem 1.2rem 1.5rem;
+    margin: 1.2rem 0;
+}
+.inline-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem 2rem;
+    align-items: flex-end;
+    margin: 0.8rem 0;
+}
+.inline-group .field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    flex: 1 0 180px;
+}
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    margin: 0.6rem 0;
+}
+.field-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem 1.8rem;
+    align-items: flex-end;
+}
+
+/* forms & inputs – absolutely plain */
+label {
+    font-weight: 450;
+    font-size: 0.95rem;
+}
+input, select, textarea {
+    font: inherit;
+    padding: 0.4rem 0.6rem;
+    border: 1px solid #222;
+    background: transparent;
+    color: #000;
+    width: 100%;
+    max-width: 320px;
+}
+textarea {
+    max-width: 450px;
+    min-height: 60px;
+    resize: vertical;
+}
+input[type="text"], input[type="number"] {
+    width: 100%;
+    max-width: 280px;
+}
+select {
+    max-width: 280px;
+    appearance: auto;
+}
+
+/* buttons – no color, no background, only borders */
+button, .btn {
+    display: inline-block;
+    font: inherit;
+    padding: 0.4rem 1.2rem;
+    border: 1px solid #111;
+    background-color: rgb(195, 195, 195);
+    color: #000;
+    cursor: pointer;
+    border-radius: 20px;
+    margin: 0.25rem 0.2rem;
+    text-decoration: none;
+    transition: none;
+    letter-spacing: 0.02em;
+}
+button:hover, .btn:hover {
+    background-color: orange;    /* very light grey only on hover – but still no color */
+    border-color: #000;
+}
+button:active {
+    background: #d0d0d0;
+}
+.btn-sm {
+    padding: 0.2rem 0.8rem;
+    font-size: 0.9rem;
+}
+
+/* simple layout helpers */
+.flex-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem 1.5rem;
+    align-items: center;
+}
+.mt-1 { margin-top: 0.8rem; }
+.mb-1 { margin-bottom: 0.8rem; }
+.border-top { border-top: 1px solid #aaa; padding-top: 1.2rem; }
+
+hr {
+    border: none;
+    border-top: 1px solid #999;
+    margin: 1.5rem 0;
+}
+
+.inline-code {
+    font-family: monospace;
+    background: #f0f0f0;
+    padding: 0.1rem 0.4rem;
+    border: 1px solid #ccc;
+}

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Page | GlobzVerse</title>
+    <link rel="stylesheet" href="admin-dashboard.css">
+</head>
+<body>
+    <div class="dashboard">
+        <h1>Admin Dashboard</h1>
+
+        <div class="section">
+            <h2>Add Destination</h2>
+            <div class="field">
+                <label for="destName">Destination name</label>
+                <input type="text" id="destName" placeholder="e.g. Paris, Tokyo" />
+            </div>
+            <div class="field">
+                <label for="destDesc">Description / about</label>
+                <textarea id="destDesc" placeholder="short description, flights, hotels info…"></textarea>
+            </div>
+            <button id="insertDestinationBtn">Insert destination into database</button>
+        </div>
+
+        <!-- ========= SELECT DESTINATION ========= -->
+        <div class="section">
+            <h2> Select Destination</h2>
+            <div class="inline-group">
+                <div class="field">
+                    <label for="selectDest">Choose destination</label>
+                    <select id="selectDest">
+                        <option value="">-- select --</option>
+                        <option value="paris">Paris</option>
+                        <option value="tokyo">Tokyo</option>
+                        <option value="bali">Bali</option>
+                        <option value="nyc">New York</option>
+                    </select>
+                </div>
+                <button id="selectDestBtn">Select</button>
+            </div>
+
+            <!-- ---- Add Activity (inside select) ---- -->
+            <div class="sub-section">
+                <h3> Add Activity</h3>
+                <div class="field-row">
+                    <div class="field">
+                        <label for="activityType">Activity type</label>
+                        <select id="activityType">
+                            <option value="tourist">Tourist Places</option>
+                            <option value="fun">Fun Activities</option>
+                            <option value="hotel">Hotels</option>
+                        </select>
+                    </div>
+                    <div class="field">
+                        <label for="activityName">Name / place</label>
+                        <input type="text" id="activityName" placeholder="e.g. Eiffel Tower" />
+                    </div>
+                    <div class="field">
+                        <label for="activityDesc">Description (optional)</label>
+                        <input type="text" id="activityDesc" placeholder="details, address..." />
+                    </div>
+                </div>
+                <button id="addActivityBtn"> Add Activity</button>
+            </div>
+
+            <!-- ---- Delete Activity ---- -->
+            <div class="sub-section">
+                <h3>Delete Activity</h3>
+                <div class="field-row">
+                    <div class="field">
+                        <label for="delActivityId">Activity ID or name</label>
+                        <input type="text" id="delActivityId" placeholder="e.g. act_123 or 'Louvre'" />
+                    </div>
+                    <button id="deleteActivityBtn">Delete Activity</button>
+                </div>
+            </div>
+
+            <!-- ---- Edit Navigation (steps) ---- -->
+            <div class="sub-section">
+                <h3> Edit Navigation (steps)</h3>
+                <div class="field-row">
+                    <div class="field">
+                        <label for="stepId">Step ID (for search/update/delete)</label>
+                        <input type="text" id="stepId" placeholder="step_001" />
+                    </div>
+                    <div class="field">
+                        <label for="stepTitle">Step title</label>
+                        <input type="text" id="stepTitle" placeholder="e.g. Arrival" />
+                    </div>
+                    <div class="field">
+                        <label for="stepDesc">Step description</label>
+                        <input type="text" id="stepDesc" placeholder="details" />
+                    </div>
+                </div>
+                <div class="flex-wrap">
+                    <button id="addStepBtn"> Add Step</button>
+                    <button id="insertStepBtn"> Insert Step</button>
+                    <button id="deleteStepBtn"> Delete Step</button>
+                    <button id="updateStepBtn"> Update Step</button>
+                    <button id="searchStepBtn"> Search by Step ID</button>
+                    <button id="displayStepsBtn"> Display Steps</button>
+                </div>
+            </div>
+
+            <!-- ---- Sort Hotels ---- -->
+            <div class="sub-section">
+                <h3> Sort Hotels</h3>
+                <div class="field-row">
+                    <div class="field">
+                        <label for="sortHotelsBy">Sort by</label>
+                        <select id="sortHotelsBy">
+                            <option value="name">Name</option>
+                            <option value="price">Price (low→high)</option>
+                            <option value="rating">Rating</option>
+                        </select>
+                    </div>
+                    <button id="sortHotelsBtn">Sort Hotels</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========= DETECT DUPLICATE DESTINATIONS ========= -->
+        <div class="section">
+            <h2> Detect Duplicate Destinations</h2>
+            <div class="field-row">
+                <div class="field">
+                    <label for="dupCheckName">Destination name to check</label>
+                    <input type="text" id="dupCheckName" placeholder="e.g. Paris" />
+                </div>
+                <button id="detectDuplicateBtn">Detect Duplicate</button>
+            </div>
+            
+        </div>
+
+        <!-- ========= DELETE DESTINATION ========= -->
+        <div class="section">
+            <h2> Delete Destination</h2>
+            <div class="field-row">
+                <div class="field">
+                    <label for="deleteDestName">Destination name or ID</label>
+                    <input type="text" id="deleteDestName" placeholder="e.g. Tokyo" />
+                </div>
+                <button id="deleteDestinationBtn">Delete Destination</button>
+            </div>
+            
+        </div>
+
+        <!-- ========= MISC: activity / flight / hotel info (extra) ========= -->
+        <div class="section" style="border-style: dashed;">
+            <h4> Extra: Flight & Hotel info (example fields)</h4>
+            <div class="field-row">
+                <div class="field">
+                    <label for="flightInfo">Flight details</label>
+                    <input type="text" id="flightInfo" placeholder="Airline, flight#, time" />
+                </div>
+                <div class="field">
+                    <label for="hotelInfo">Hotel name / reference</label>
+                    <input type="text" id="hotelInfo" placeholder="e.g. Hilton, room 404" />
+                </div>
+                <button id="extraInfoBtn">Update info</button>
+            </div>
+            
+        </div>
+
+        <!-- simple output area (no color) -->
+        <div style="border: 1px solid #777; padding: 1rem; margin: 2rem 0; background: transparent;">
+            <p style="font-weight: 500;"> Log / output area (for JS messages)</p>
+            <div id="outputBox" style="border: 1px solid #aaa; padding: 0.8rem; min-height: 60px; font-family: monospace; background: transparent;">
+                ready.
+            </div>
+        </div>
+    </div>
+
+    <script src="admin-dashboard.js"></script>
+</body>
+</html>

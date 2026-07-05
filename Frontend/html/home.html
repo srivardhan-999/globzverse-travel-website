@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | GlobzVerse</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Boldonse&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+
+    <link rel="icon" href="assets/images/favicon.ico" type="image/x-icon">
+    <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/home.css">
+</head>
+<body>
+    <header class="hero-section">
+        <video src="../../assets/images/background video.mp4" class="hero-video" autoplay loop muted playsinline>
+            Your browser does not support the video tag
+        </video>
+
+        <nav class="navbar home" id="navbar">
+            <div class="nav-container">
+                <a href="/" class="nav-logo" style="text-decoration: none;">GlobzVerse</a>
+                <ul class="nav-menu-desktop">
+                    <li class="nav-item">
+                        <a href="../html/home.html" class="nav-link"> Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#places" class="nav-link">Places</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#aboutus" class="nav-link">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#mobileApp" class="nav-link">Mobile App</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#faqs" class="nav-link">FAQs</a>
+                    </li>
+                </ul>
+                <div class="nav-right">
+
+                    <a href="../html/register.html" class="nav-button" id="signup-btn">
+                        Sign Up
+                    </a>
+
+                    <div class="profile" id="desktop-profile">
+                        <a href="../html/profile.html">
+                            <img src=""  class="desktop-pfp">
+                        </a>
+                        <span id="desktop-username"></span>
+                        <a href="#" class="logout desktop-logout">Logout</a>
+                    </div>
+
+                    <div class="hamburger" id="hamburger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+
+                </div>
+            </div>
+        </nav>
+
+
+        <ul class="nav-menu-mobile" id="mobileMenu">
+            <i class="ri-close-line close-menu-icon" id="closeMenu" style="cursor: pointer;"></i>
+
+            <div class="mobile-profile" id="mobile-profile" style="display:none;">
+                <a href="../html/profile.html">
+                    <img src="" class="mobile-pfp">
+                </a>
+                <span id="mobile-username"></span>
+                <a href="#" class="logout mobile-logout">Logout</a>
+            </div>
+
+            <a href="../html/home.html" class="nav-link"> Home</a>
+            <a href="#places" class="nav-link">Places</a>
+            <a href="#aboutus" class="nav-link">About Us</a>
+            <a href="#mobileApp" class="nav-link">Mobile App</a>
+            <a href="#faqs" class="nav-link">FAQs</a>
+            <a href="../html/register.html" class="nav-button" id="mobile-signup-btn">
+                Sign Up
+            </a>
+        </ul>
+
+        <div class="hero-content">
+            <h1>FIND THE<br>PERFECT PLACE<br>FOR YOU</h1>
+            <p>Explore the world with GlobzVerse, discover new destinations</p>
+        </div>
+
+        <div class="booking-form">
+            <form action="#" class="booking-">
+                <div class="form-group">
+                    <label for="location">Location</label>
+                    <input type="text" id="location" placeholder="where are you going?">
+                </div>
+                <div class="form-group">
+                    <label for="location">Check In</label>
+                    <input type="text" id="check-in" placeholder="Add check in date" 
+                    onfocus="(this.type='date')"
+                    onblur="(this.type='text')">
+                </div>
+                <div class="form-group">
+                    <label for="location">Check Out</label>
+                    <input type="text" id="check-out" placeholder="Add check out date" 
+                    onfocus="(this.type='date')"
+                    onblur="(this.type='text')">
+                </div>
+                <div class="form-group">
+                    <label for="location">Traveler</label>
+                    <input type="number" id="traveler" placeholder="How many are travelling" 
+                    min="1">
+                </div>
+                <button type="submit" class="form-submit-btn" aria-label="Search">
+                    <i class="ri-search-line" style="font-size: 1.6rem; cursor: pointer; margin: 0 auto;"></i>
+                </button>
+            </form>
+        </div>
+
+        <div class="hero-bottom-info">
+            <div class="bottom-info-left">
+                <h2>Kashmir</h2>
+                <p>Experience the breathtaking beauty of Kashmir, a land of snow-covered peaks, tranquil lakes, and lush valleys. Perfect for nature lovers, adventure seekers, and anyone looking for a peaceful getaway.</p>
+            </div>
+            <div class="bottom-info-right">
+                <a href="#popular-section" class="scroll-down">
+                    <i class="ri-arrow-down-line" style="font-size: 1.7rem; cursor: pointer; margin: 0 auto;"></i>
+                    <span>Scroll<br>Down</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="popular-section" id="popular-section">
+            <div class="container">
+
+                <div class="popular-header">
+                    <div class="popular-header-text">
+                        <h2>THE JOURNEY THAT LIVES<br>IN THE HEART</h2>
+                        <p id="description">Every journey tells a story. Whether you're chasing snow-covered mountains, serene lakes, vibrant cities, or hidden valleys, we help you plan unforgettable experiences with ease. Discover destinations tailored to your interests and create memories that last a lifetime.</p>
+                    </div>
+                    <div class="popular-header-button">
+                        <a href="#explore" class="btn" id="explore-btn">Explore</a>
+                    </div>
+                </div>
+                <div class="popular-grid collapsed">
+
+                    <a href="#" class="popular-card" style="background-image: url('../../assets/images/goa.jpg');">
+                        <div class="popular-card-arrow">
+                            <i class="ri-arrow-right-up-line arrow"></i>
+                        </div>
+                        <div class="popular-card-content">
+                            <h3>GOA</h3>
+                            <p>Discover the vibrant charm of Goa, where pristine beaches, breathtaking sunsets, exciting water adventures, and lively nightlife create the perfect tropical getaway.</p>
+                        </div>
+                    </a>
+
+                    <a href="#" class="popular-card" style="background-image: url('../../assets/images/ooty.jpg');">
+                        <div class="popular-card-arrow">
+                            <i class="ri-arrow-right-up-line arrow"></i>
+                        </div>
+                        <div class="popular-card-content">
+                            <h3>OOTY</h3>
+                            <p>Escape to the serene beauty of Ooty, where misty hills, emerald tea gardens, peaceful lakes, and cool mountain air create the perfect retreat.</p>
+                        </div>
+                    </a>
+                    <a href="#" class="popular-card" style="background-image: url('../../assets/images/manali.jpg');">
+                        <div class="popular-card-arrow">
+                            <i class="ri-arrow-right-up-line arrow"></i>
+                        </div>
+                        <div class="popular-card-content">
+                            <h3>MANALI</h3>
+                            <p>Escape to the timeless beauty of Manali, a Himalayan paradise where snow-capped peaks, emerald valleys, and crystal-clear rivers create an unforgettable retreat.</p>
+                        </div>
+                    </a>
+
+                    <a href="#" class="popular-card" style="background-image: url('../../assets/images/ladakh.jpg');">
+                        <div class="popular-card-arrow">
+                            <i class="ri-arrow-right-up-line arrow"></i>
+                        </div>
+                        <div class="popular-card-content">
+                            <h3>LADAKH</h3>
+                            <p>Experience the magic of Ladakh, where majestic mountains, pristine lakes. </p>
+                        </div>
+                    </a>
+
+                    <a href="#" class="popular-card" style="background-image: url('../../assets/images/kerala.jpg');">
+                        <div class="popular-card-arrow">
+                            <i class="ri-arrow-right-up-line arrow"></i>
+                        </div>
+                        <div class="popular-card-content">
+                            <h3>KERALA</h3>
+                            <p>Experience the timeless charm of Kerala, rolling tea gardens, scenic hill stations, and sun-kissed beaches.</p>
+                        </div>
+                    </a>
+
+                    <a href="#" class="popular-card" style="background-image: url('../../assets/images/puducherry.jpg');">
+                        <div class="popular-card-arrow">
+                            <i class="ri-arrow-right-up-line arrow"></i>
+                        </div>
+                        <div class="popular-card-content">
+                            <h3>PUDUCHERRY</h3>
+                            <p>Experience the charm of Puducherry, a former French colony with a unique blend of Indian and French cultures, colonial architecture, and serene beaches.</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="popular-show-more">
+                    <a href="#" class="btn" id="show-more">Show More</a>
+                </div>
+            </div>
+        </section>
+    
+
+        <section class="popular-section" id="places"></section>
+        <section class="places-section">
+            <div class="container">
+                <div class="places-header">
+                    <h2>Choose your destination. We'll handle the rest.</h2>
+                    <p>Discover your next adventure. Search from hundreds of breathtaking destinations and let us help you plan the perfect getaway.</p>
+                </div>
+
+                <div class="plcaes-filters">
+                    <div class="filter-buttons-wrapper">
+                        <div class="filter-buttons">
+                            <button class="filter-btn active" data-filter="all">all</button>
+                            <button class="filter-btn" data-filter="japan">Japan</button>
+                            <button class="filter-btn" data-filter="germany">Germany</button>
+                            <button class="filter-btn" data-filter="switzerland">Switzerland</button>
+                            <button class="filter-btn" data-filter="uae">UAE</button>
+                            <button class="filter-btn" data-filter="united kingdom">London</button>
+                            <button class="filter-btn" data-filter="france">France</button>
+                            <button class="filter-btn" data-filter="australia">Australia</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="search-bar-container">
+                    <form action="" class="places-search">
+                        <i class="ri-search-line"></i>
+                        <input type="text" id="search-dest" placeholder="Search by country or city name...">
+                    </form>
+                </div>
+
+                <div class="places-grid">
+                    <a href="#" class="places-card" data-category="japan" style="background-image: url('../../assets/images/tokyo.jpg');">
+                        <div class="place-card-arrow">
+                            <i class="ri-arrow-right-up-line arrow"></i>
+                        </div>
+
+                        <div class="place-card-content">
+                            <span>Japan</span>
+                            <h3>Tokyo</h3>
+                        </div>
+                    </a>
+
+                    <a href="#" class="places-card" data-category="germany" style="background-image: url('../../assets/images/berlin.jpg');">
+                        <div class="place-card-arrow">
+                            <i class="ri-arrow-right-up-line arrow"></i>
+                        </div>
+
+                        <div class="place-card-content">
+                            <span>Germany</span>
+                            <h3>Berlin</h3>
+                        </div>
+                    </a>
+                    <a href="#" class="places-card" data-category="switzerland" style="background-image: url('../../assets/images/interlaken.jpg');">
+                        <div class="place-card-arrow">
+                            <i class="ri-arrow-right-up-line arrow"></i>
+                        </div>
+
+                        <div class="place-card-content">
+                            <span>Switzerland</span>
+                            <h3>Interlaken</h3>
+                        </div>
+                    </a>
+                    <a href="#" class="places-card" data-category="uae" style="background-image: url('../../assets/images/dubai.jpg');">
+                        <div class="place-card-arrow">
+                            <i class="ri-arrow-right-up-line arrow"></i>
+                        </div>
+
+                        <div class="place-card-content">
+                            <span>UAE</span>
+                            <h3>Dubai</h3>
+                        </div>
+                    </a>
+                    <a href="#" class="places-card" data-category="italy" style="background-image: url('../../assets/images/london.jpg');">
+                        <div class="place-card-arrow">
+                            <i class="ri-arrow-right-up-line arrow"></i>
+                        </div>
+
+                        <div class="place-card-content">
+                            <span>United Kingdom</span>
+                            <h3>London</h3>
+                        </div>
+                    </a>
+                    <a href="#" class="places-card" data-category="france" style="background-image: url('../../assets/images/paris.jpg');">
+                        <div class="place-card-arrow">
+                            <i class="ri-arrow-right-up-line arrow"></i>
+                        </div>
+
+                        <div class="place-card-content">
+                            <span>France</span>
+                            <h3>Paris</h3>
+                        </div>
+                    </a>
+                    <a href="#" class="places-card" data-category="australia" style="background-image: url('../../assets/images/sydney.jpg');">
+                        <div class="place-card-arrow">
+                            <i class="ri-arrow-right-up-line arrow"></i>
+                        </div>
+
+                        <div class="place-card-content">
+                            <span>Australia</span>
+                            <h3>Sydney</h3>
+                        </div>
+                    </a>
+                    <a href="#" class="places-card" data-category="australia" style="background-image: url('../../assets/images/melbourne.jpg');">
+                        <div class="place-card-arrow">
+                            <i class="ri-arrow-right-up-line arrow"></i>
+                        </div>
+
+                        <div class="place-card-content">
+                            <span>Australia</span>
+                            <h3>Melbourne</h3>
+                        </div>
+                    </a>
+                    
+                </div>
+
+                <div class="no-results-message" id="no-results-message" style="display: none;">
+                    <i class="ri-search-eye-line"></i>
+                    <h3>No Places Found</h3>
+                    <p>Sorry, We couldn't find any places matching your search or filter. Try a different one!</p>
+                </div>
+                <div class="places-view-more">
+                    <a href="#" class="btn" id="view-more-btn">View More</a>
+                </div>
+            </div>
+        </section>
+        <section></section>
+
+        <section class="testimonial-section">
+            <div class="container">
+
+                <div class="testimonial-header">
+                    <h2>REVIEW FROM OUR <br>TRAVELERS</h2>
+                    <p>Discover what our travelers have to say about their unforgettable journeys. Real experiences, genuine stories, and memories that inspire your next adventure.</p>
+                </div>
+
+                <div class="testimonial-content">
+                    <div class="testimonial-image-container">
+                        <img src="../../assets/images/melbourne.jpg" alt="Melbourne" class="testimonial-place-img">
+
+                        <img src="../../assets/images/blazer pfp.jpeg" alt="John Doe" class="testimonial-profile-img">
+                    </div>
+                    <div class="testimonial-review">
+                        <div class="review-text">
+                            <p>My trip to Melbourne was an unforgettable experience! The itinerary was perfectly planned, allowing me to explore iconic attractions like Federation Square, the Great Ocean Road, and the vibrant laneways filled with art and cafés. Everything, from accommodations to transportation, was seamless and stress-free.</p>
+                        </div>
+
+                        <div class="client-info">
+                            <h3 class="client-name">John Doe</h3>
+                            <span class="client-location">Trip to Melbourne,Australia</span>
+                        </div>
+                        <div class="testimonial-stars">
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-button-container">
+                    <a href="#" class="btn">WRITE YOURS</a>
+                </div>
+            </div>
+        </section>
+        
+        <section class="faq-section" id="faqs">
+            <div class="container">
+                <div class="faq-header">
+                    <h2>FREQUENTLY ASKED <br> QUESTIONS</h2>
+                    <p>Find answers to the most frequently asked questions about bookings, destinations, payments, cancellations, and travel planning—all in one place.</p>
+                </div>
+
+                <div class="faq-accordion">
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>How do I book a trip?</span>
+                            <div class="faq-icon-wrapper">
+                                <i class="ri-arrow-down-s-line"></i>
+                            </div>
+                        </button>
+
+                        <div class="faq-answer">
+                            <div class="faq-answer-content">
+                                <p>Booking your trip is simple! Browse your preferred destination, explore available travel packages, and follow the booking process. Once your booking is confirmed, you'll receive all the necessary travel details.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Can I cancel or modify my booking?</span>
+                            <div class="faq-icon-wrapper">
+                                <i class="ri-arrow-down-s-line"></i>
+                            </div>
+                        </button>
+
+                        <div class="faq-answer">
+                            <div class="faq-answer-content">
+                                <p>Yes. You can request changes or cancellations based on the terms and conditions of your selected package. Cancellation fees or refunds may vary depending on the booking policy.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Are flights and hotels included in the travel packages</span>
+                            <div class="faq-icon-wrapper">
+                                <i class="ri-arrow-down-s-line"></i>
+                            </div>
+                        </button>
+
+                        <div class="faq-answer">
+                            <div class="faq-answer-content">
+                                <p>Most of our travel packages include accommodation and selected transportation. Package inclusions may vary, so be sure to check the details before confirming your booking.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Do I need a passport or visa for international travel?</span>
+                            <div class="faq-icon-wrapper">
+                                <i class="ri-arrow-down-s-line"></i>
+                            </div>
+                        </button>
+
+                        <div class="faq-answer">
+                            <div class="faq-answer-content">
+                                <p>Yes. International destinations generally require a valid passport, and some countries also require a visa. Travelers are responsible for ensuring they have the necessary travel documents before departure.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="app-download-section" id="mobileApp">
+            <div class="container">
+                <div class="app-download-header">
+                    <h2>DOWNLOAD OUR MOBILE APP</h2>
+                    <p>Travel smarter with our mobile app. Discover amazing destinations, book your dream trips in minutes, receive real-time travel updates, and manage every journey effortlessly—all from the palm of your hand.</p>
+                </div>
+
+                <div class="app-buttons-container">
+                    <a href="#" class="app-store-btn">
+                        <i class="ri-apple-fill"></i>
+                        <span>Download on the 
+                            <strong>App Store</strong>
+                        </span>
+                    </a>
+                    <a href="#" class="google-play-btn">
+                        <i class="ri-google-play-fill"></i>
+                        <span>Download on the 
+                            <strong>Google Play</strong>
+                        </span>
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <footer class="footer-section" id="aboutus">
+            <div class="container">
+                <div class="footer-top">
+                    <div class="footer-col footer-col-logo">
+                        <a href="home.html" class="footer-logo">GlobzVerse</a>
+                        <p>Explore the world's most breathtaking destinations with ease. We make every journey memorable through seamless planning, trusted services, and unforgettable travel experiences.</p>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4>about</h4>
+                        <ul>
+                            <li><a href="#about">About Us</a></li>
+                            <li><a href="#features">Features</a></li>
+                            <li><a href="#news">News</a></li>
+                            <li><a href="#plans">Plans</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4>Company</h4>
+                        <ul>
+                            <li><a href="#why">Why GlobzVerse</a></li>
+                            <li><a href="#partner">Partner with Us</a></li>
+                            <li><a href="#faq">FAQs</a></li>
+                            <li><a href="#blog">Blog</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4>Support</h4>
+                        <ul>
+                            <li><a href="#">Account</a></li>
+                            <li><a href="#">Support Center</a></li>
+                            <li><a href="#">Feedback</a></li>
+                            <li><a href="#contact">Contact Us</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="footer-bottom">
+                    <hr class="footer-divider">
+                    <div class="footer-bottom-content">
+                        <p class="copyright-text">&copy; GlobzVerse 2026. All rights reserved.</p>
+                        <div class="social-icons">
+                            <a href="#" aria-label="Facebook">
+                                <i class="ri-facebook-fill"></i>
+                            </a>
+                            <a href="#" aria-label="Twitter">
+                                <i class="ri-twitter-x-fill"></i>
+                            </a>
+                            <a href="#" aria-label="Instagram">
+                                <i class="ri-instagram-line"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <script src="../js/home.js"></script>
+</body>
+</html>

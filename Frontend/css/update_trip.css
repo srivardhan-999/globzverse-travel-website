@@ -1,0 +1,34 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.main{
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(135deg, rgba(0, 0, 0, 0.3)50%, rgba(0, 0, 0, 0.3)50%), url(view.jpg);
+    background-size: cover;
+    background-position: center;
+}
+.header{
+    padding: 20px;
+}
+.header .name{
+    color: white;
+}
+.header .name p{
+    padding-left: 30px;
+    font-size: 48px;
+}
+.trip_name{
+    background-color: white;
+    border-radius: 20px;
+    width: 36%;
+    margin: auto;
+}
+.trip_name p{
+    padding: 10px;
+    font-size: 70px;
+    color: black;
+}

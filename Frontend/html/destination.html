@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search destinations | GlobezVerse</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Boldonse&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+
+    <link rel="icon" href="assets/images/favicon.ico" type="image/x-icon">
+    <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.min.css" rel="stylesheet" />
+
+    <link rel="stylesheet" href="../css/home.css">
+</head>
+<body>
+    
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="../html/home.html" class="nav-logo" style="text-decoration: none;">GlobzVerse</a>
+            <ul class="nav-menu-desktop">
+                <li class="nav-item">
+                    <a href="../html/home.html" class="nav-link"> Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#places" class="nav-link">Places</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#aboutus" class="nav-link">About Us</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#mobileApp" class="nav-link">Mobile App</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#faqs" class="nav-link">FAQs</a>
+                </li>
+            </ul>
+            <div class="nav-right">
+
+                <a href="../html/register.html" class="nav-button" id="signup-btn">
+                    Sign Up
+                </a>
+
+                <div class="profile" id="desktop-profile">
+                    <a href="../html/profile.html">
+                        <img src=""  class="desktop-pfp">
+                    </a>
+                    <span id="desktop-username"></span>
+                    <a href="#" class="logout desktop-logout">Logout</a>
+                </div>
+
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+            </div>
+        </div>
+    </nav>
+
+    <ul class="nav-menu-mobile" id="mobileMenu">
+        <i class="ri-close-line close-menu-icon" id="closeMenu"></i>
+
+        <div class="mobile-profile" id="mobile-profile" style="display:none;">
+            <a href="../html/profile.html">
+                <img src="" class="mobile-pfp">
+            </a>
+            <span id="mobile-username"></span>
+            <a href="#" class="logout mobile-logout">Logout</a>
+        </div>
+
+        <a href="../html/home.html" class="nav-link"> Home</a>
+        <a href="#places" class="nav-link">Places</a>
+        <a href="#aboutus" class="nav-link">About Us</a>
+        <a href="#mobileApp" class="nav-link">Mobile App</a>
+        <a href="#faqs" class="nav-link">FAQs</a>
+        <a href="../html/register.html" class="nav-button" id="mobile-signup-btn">
+            Sign Up
+        </a>
+    </ul>
+
+
+    <main>
+        <section class="destination-section">
+            <div class="container">
+
+                <div class="destination-header">
+                    <h1 id="destination-title">Loading....</h1>
+                    <p>Explore your destination with detailed information, stunning views, and useful travel insights to help you plan an unforgettable journey.</p>
+                </div>
+                <div class="masonry-grid" id="masonry-grid">
+                </div>
+
+                <div id="loading-message" style="text-align: center; padding: 2rem;">
+                    <p>Loading images...</p>
+                </div>
+
+                <div id="error-message" style="text-align: center; padding: 2rem; display: none;">
+                    <h2>Oops! Destination not found.</h2>
+                    <p>We couldn't find the destination you're looking for, Try another one...</p>
+                    <a href="home.html" class="btn" style="margin-top: 1rem;">Back to Home</a>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer-section" id="aboutus">
+            <div class="container">
+                <div class="footer-top">
+                    <div class="footer-col footer-col-logo">
+                        <a href="../html/home.html" class="footer-logo">GlobzVerse</a>
+                        <p>Explore the world's most breathtaking destinations with ease. We make every journey memorable through seamless planning, trusted services, and unforgettable travel experiences.</p>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4>about</h4>
+                        <ul>
+                            <li><a href="#about">About Us</a></li>
+                            <li><a href="#features">Features</a></li>
+                            <li><a href="#news">News</a></li>
+                            <li><a href="#plans">Plans</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4>Company</h4>
+                        <ul>
+                            <li><a href="#why">Why GlobzVerse</a></li>
+                            <li><a href="#partner">Partner with Us</a></li>
+                            <li><a href="#faq">FAQs</a></li>
+                            <li><a href="#blog">Blog</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4>Support</h4>
+                        <ul>
+                            <li><a href="#">Account</a></li>
+                            <li><a href="#">Support Center</a></li>
+                            <li><a href="#">Feedback</a></li>
+                            <li><a href="#contact">Contact Us</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="footer-bottom">
+                    <hr class="footer-divider">
+                    <div class="footer-bottom-content">
+                        <p class="copyright-text">&copy; GlobzVerse 2026. All rights reserved.</p>
+                        <div class="social-icons">
+                            <a href="#" aria-label="Facebook">
+                                <i class="ri-facebook-fill"></i>
+                            </a>
+                            <a href="#" aria-label="Twitter">
+                                <i class="ri-twitter-x-fill"></i>
+                            </a>
+                            <a href="#" aria-label="Instagram">
+                                <i class="ri-instagram-line"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+
+
+    <script src="../js/home.js"></script>
+    <script src="../js/destination.js"></script>
+</body>
+</html>

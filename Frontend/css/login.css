@@ -1,0 +1,118 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.main{
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(135deg, rgba(0, 0, 0, 0.4)50%, rgba(0,0,0,0.4)50%), url(../../assets/images/globe.jpg);
+    background-size: cover;
+    background-position: center;
+
+}
+
+.navbar{
+    width: 100%;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 50px;
+}
+.icon{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-direction: column;
+}
+.logo{
+    font-size: 40px;
+    font-weight: bold;
+    color: #fff;
+    padding-top: 50px;
+}
+.description{
+    font-size: 16px;
+    font-weight: 20px;
+    color : #fff;
+}
+.wrapper{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 120px;
+}
+.login-form h1{
+    color: white;
+    text-align: center;
+}
+.login-form{
+    backdrop-filter: blur(8px);
+    padding: 25px;
+    background: rgba(161, 161, 161, 0.01);
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    box-shadow: 0px 8px 32px rgba(0,0,0,1);
+    align-items: center;
+    align-content: center;
+    text-align: center;
+}
+.input-box{
+    display: flex;
+    align-items: center;
+    padding: 30px;
+    padding-left: 20px;
+    padding-bottom: 0px;
+}
+.input-box input{
+    padding: 10px;
+    border-radius: 20px;
+    width: 200px;
+    border-color: white;
+    background-color: white;
+}
+
+.forgot-pass{
+    padding-top: 10px;
+    padding-bottom: 15px;
+}
+.forgot-pass p{
+    font-size: 15px;
+}
+.forgot-pass p a{
+    text-decoration: none;
+    color:rgb(255, 255, 255);
+}
+.forgot-pass p a:hover{
+    color: orange;
+    text-decoration: underline;
+}
+
+.btn{
+    font-size: 16px;
+    text-align: center;
+    padding: 10px;
+    width: 80%;
+    border: 2px white;
+    border-radius: 20px;
+}
+.btn:hover{
+    background-color: orange;
+}
+.register{
+    display: flex;
+    align-items: center;
+    padding-top: 8px;
+}
+.register p{
+    font-size: 18px;
+}
+.register p a{
+    text-decoration: none;
+    color:rgb(255, 255, 255);
+}
+.register p a:hover{
+    color: rgb(2, 2, 255);
+    text-decoration: underline;
+}
